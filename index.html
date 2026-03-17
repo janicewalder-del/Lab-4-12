@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GGR472 Lab 4</title>
+    <!-- mapbox API -->
+    <script src='https://api.mapbox.com/mapbox-gl-js/v3.10.0/mapbox-gl.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v3.10.0/mapbox-gl.css' rel='stylesheet' />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Turf.js -->
+    <script src='https://unpkg.com/@turf/turf@7.2.0/turf.min.js'></script>
+</head>
+
+<body>
+
+    <div class="panel">
+        <p style="font-weight: 600; font-size: large;">Collisions in Toronto</p>
+        <p>GGR 472 Lab 4</p><br>
+
+        <p style="font-weight: 600;">Introduction</p>
+
+        <p>This map visualizes the frequency of cyclist-pedestrian collisions in Toronto.</p><br>
+
+        <p style="font-weight: 600;">Legend</p>
+
+        <p>Number of collisions</p>
+
+        <div>
+            <span class="legend-symbol" style="background-color:#ffffcc;"></span>
+            0
+        </div>
+
+        <div>
+            <span class="legend-symbol" style="background-color:#c2e699;"></span>
+            12
+        </div>
+
+        <div>
+            <span class="legend-symbol" style="background-color:#78c679;"></span>
+            24
+        </div>
+
+        <div>
+            <span class="legend-symbol" style="background-color:#31a354;"></span>
+            36
+        </div>
+
+        <div>
+            <span class="legend-symbol" style="background-color:#006837;"></span>
+            48
+        </div>
+
+        <div>
+            <span class="legend-symbol" style="background-color:#004529;"></span>
+            60
+        </div><br>
+
+        <p style="font-weight: 600;">Data</p>
+
+        <div id="filters" class="checkbox_container">
+            <input type="checkbox" id="toggle-col">
+            <label for="collisions"> Show individual collisions as points</label><br>
+        </div>
+    </div>
+
+    <!-- MAP CONTAINER -->
+    <div id='map' class='map'></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
